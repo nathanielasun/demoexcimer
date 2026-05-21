@@ -1,0 +1,7 @@
+# Electrode discharge (self-field absorbed power)
+preset: discharge_krf
+drive_mode: self_field_only
+include_self_field_in_absorbed_power: true
+electrode_bc_enabled: true
+electrode_left_phi_v: 0
+electrode_right_phi_v: 500

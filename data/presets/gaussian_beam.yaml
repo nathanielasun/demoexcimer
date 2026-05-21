@@ -1,0 +1,5 @@
+# Focused Gaussian microwave drive
+preset: gaussian_beam
+drive_mode: gaussian_beam
+field_enabled: true
+beam_waist_m: 0.5e-6

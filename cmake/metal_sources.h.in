@@ -1,0 +1,9 @@
+#pragma once
+
+namespace demoexcimer {
+
+inline constexpr const char* kMetalShaderSource = R"DEMO_METAL_SRC(
+@METAL_KERNEL_COMBINED@
+)DEMO_METAL_SRC";
+
+}  // namespace demoexcimer

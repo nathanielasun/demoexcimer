@@ -1,0 +1,5 @@
+# Electron-beam energy deposition (host heating)
+preset: ebeam_krf
+drive_mode: electron_beam
+ebeam_power_w: 1.0e5
+ebeam_radius_m: 1.0e-6

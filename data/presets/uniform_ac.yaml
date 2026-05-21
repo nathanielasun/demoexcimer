@@ -1,0 +1,7 @@
+# ECR / uniform RF drive precursor
+preset: uniform_ac
+drive_mode: uniform_ac
+field_enabled: true
+field_wave_number: 0
+magnetic_bz: 0.1
+microwave_frequency_hz: 2.45e9

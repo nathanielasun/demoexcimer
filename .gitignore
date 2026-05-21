@@ -1,0 +1,46 @@
+# Build artifacts
+build/
+build-*/
+*.o
+*.a
+*.dylib
+*.so
+*.metallib
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# Binaries left in source tree
+/demoexcimer
+/ui
+
+# Simulation outputs
+bench_*.csv
+bench_*.html
+plasma_*.h5
+plasma_*.csv
+plasma_*.html
+*_statistics.csv
+*_statistics.html
+*_timeshots.h5
+
+# macOS / editor crud
+.DS_Store
+.vscode/
+.idea/
+.cache/
+*.swp
+*.swo
+*~
+
+# Sanitizer outputs
+*.dSYM/
+
+# Docs site (TypeScript)
+docs/node_modules/
+docs/dist/
+docs/.vite/
+docs/*.tsbuildinfo
